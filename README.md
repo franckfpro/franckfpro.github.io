@@ -28,3 +28,5 @@
 ---
 
 - [jdr-ressources](/jdr-ressources/)
+- [kubernetes-references](/kubernetes-references/)
+
